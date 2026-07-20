@@ -1,23 +1,18 @@
-# Namaskar 🙏 , I'm  Samyak
+# Namaskar 🙏, I'm Samyak
+I enjoy building things, understanding how they work, and pushing myself to learn faster every day.
 
-i solve problems and pick up concepts fast. currently exploring, building, and breaking things.
-
+Currently focused on software engineering, system design fundamentals, and writing better code than I did yesterday.
 ---
-
-### stack
-* **languages:** `c++` | `python` | `html` *(learning `java`)*
-* **workflow:** heavy AI integration for rapid builds
-
+## stack
+- **languages:** `C++` | `Python` | `HTML` *(learning `Java`)*
+- **workflow:** AI-assisted development, rapid prototyping, problem solving
+- **currently exploring:** software architecture, backend systems, DSA
 ---
-
-### focus
-> deep in the learning phase. software architecture, system logic, moving fast.
-
+## focus
+> still early in the journey. learning deeply, building consistently, improving one project at a time.
 ---
-
-### off clock
-* **gym:** heavy lifting
-* **cats:** quiet energy
-* **media:** music & anime in the background
-
----
+## beyond code
+- leading hackathon and personal projects
+- public speaking & technical presentations
+- lifting heavy and staying disciplined
+- building things that solve real problems
